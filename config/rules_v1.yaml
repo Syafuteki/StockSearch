@@ -1,0 +1,22 @@
+name: swing_breakout
+version: 1
+price_min_jpy: 300
+scale_category_allow:
+  - TOPIX Large70
+  - TOPIX Mid400
+adv20_traded_value_min_jpy: 100000000
+adv20_volume_min: 200000
+vol_ratio_20_min: 2.0
+ret_1d_max: 0.12
+score_weights:
+  ret_5: 0.45
+  vol_ratio_20: 0.35
+  close_ma20_ratio: 0.20
+store_top_n: 30
+notify_top_n: 10
+cooldown_days: 3
+override_if_score_improves_pct: 0.20
+entry: next_open
+stop_pct: 0.07
+target_pct: 0.15
+time_stop_days: 10
